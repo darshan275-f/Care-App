@@ -17,6 +17,7 @@ const moodRoutes = require('./routes/mood.routes');
 const taskRoutes = require('./routes/task.routes');
 const insightsRoutes = require('./routes/insights.routes');
 const uploadRoutes = require('./routes/upload.routes');
+const memoryBookRoutes = require('./routes/memoryBook.routes');
 
 const app = express();
 
@@ -50,6 +51,7 @@ app.use('/api/moods', moodRoutes);
 app.use('/api/tasks', taskRoutes);
 app.use('/api/insights', insightsRoutes);
 app.use('/api/upload', uploadRoutes);
+app.use('/api/memory-book', memoryBookRoutes);
 
 app.use(notFoundHandler);
 app.use(errorHandler);

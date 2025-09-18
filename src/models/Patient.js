@@ -16,8 +16,12 @@ const PatientSchema = new mongoose.Schema(
 		profile: {
 			dateOfBirth: Date,
 			address: String,
-			emergencyContact: String,
 		},
+		emergencyContacts: [{
+			name: { type: String, required: true },
+			phone: { type: String, required: true },
+			role: { type: String, required: true, enum: ['doctor', 'caretaker', 'family', 'friend', 'other'] },
+		}],
 	},
 	{ timestamps: true }
 );
